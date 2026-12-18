@@ -40,7 +40,7 @@ The **global online invoicing & payment links market** is estimated at **$12–1
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Description | Payment Links / Gateways | Best For |
+| Project | ⭐ GitHub_Stars | License | Description | Payment Links / Gateways | Best For |
 |---------|---------|---------|-------------|--------------------------|----------|
 | [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) | [![Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social)](https://github.com/invoiceninja/invoiceninja/stargazers) | Elastic v2 | Complete invoicing platform with native **Payment Links**—shareable URLs for one-time/recurring products, promo codes, client self-service portal | **10+ native gateways**: Stripe, PayPal, Square, Authorize.net, Braintree, GoCardless, Mollie, PayStack, Razorpay, Flutterwave | Self-hosters wanting the most complete OSS invoicing with native Payment Links & gateways |
 | [Akaunting](https://github.com/akaunting/akaunting) | [![Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social)](https://github.com/akaunting/akaunting/stargazers) | GPL-3.0 | Full online accounting + invoicing — double-entry, multi-currency, client portal, REST API, app store for extensions | Stripe, PayPal, Mollie, Razorpay, PayStack via official/3rd-party apps | Businesses wanting accounting + invoicing in one self-hosted package |
@@ -52,7 +52,7 @@ The **global online invoicing & payment links market** is estimated at **$12–1
 | [SolidInvoice](https://github.com/solidinvoice/solidinvoice) | [![Stars](https://img.shields.io/github/stars/solidinvoice/solidinvoice?style=social)](https://github.com/solidinvoice/solidinvoice/stargazers) | MIT | Free invoicing — quotes→invoices, card/PayPal pay buttons, auto-mark paid on payment receipt | Stripe, PayPal (built-in), manual | Freelancers wanting lightweight free invoicing with embedded pay buttons |
 | [InvoiceShelf](https://github.com/InvoiceShelf/InvoiceShelf) | [![Stars](https://img.shields.io/github/stars/InvoiceShelf/InvoiceShelf?style=social)](https://github.com/InvoiceShelf/InvoiceShelf/stargazers) | MIT | Laravel invoicing — clients, products, recurring, expenses, reports, multi-currency, PDF | Stripe, PayPal, Razorpay, Flutterwave, PayStack via gateways | Teams wanting modern Laravel invoicing with multiple gateway options |
 
-> **Sorted by GitHub stars (descending)** — community adoption signal.
+> **Sorted by GitHub_Stars (descending)** — community adoption signal.
 
 ---
 
@@ -71,7 +71,7 @@ The **global online invoicing & payment links market** is estimated at **$12–1
 
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. Include: **name, link, 1–2 sentence description, SaaS vs open-source, pricing, free tier limits, company size (for SaaS), stars (for OSS)**
+3. Include: **name, link, 1–2 sentence description, SaaS vs open-source, pricing, free tier limits, company size (for SaaS), GitHub_Stars (for OSS)**
 4. Submit **PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
